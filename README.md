@@ -1,16 +1,71 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
+# Starinteriors — Interior Design Website
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+A modern, responsive website developed for **Starinteriors**, an interior and exterior design business.
 
-## React Compiler
+🌐 **Live Website:** [https://www.starinteriors.info](https://www.starinteriors.info)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Overview
 
-## Expanding the ESLint configuration
+Starinteriors is a client website created to establish the business’s online presence and showcase its interior and exterior design services. The website presents the company’s work, services, and customer testimonials, and provides visitors with convenient ways to make enquiries.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The project involved frontend development, responsive design, deployment, and connecting the website to a custom domain.
+
+## Features
+
+- Responsive design for desktop, tablet, and mobile devices
+- Home page introducing the business
+- Services section
+- Project gallery showcasing completed work
+- About section
+- Customer testimonials
+- Contact information and enquiry options
+- Social media links
+- Animations and interactive UI elements
+- Basic SEO metadata
+- Live deployment with a custom domain
+
+## Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| React | Building the user interface |
+| Vite | Development server and build tooling |
+| Tailwind CSS | Styling and responsive layouts |
+| Framer Motion | Animations and transitions |
+| Lucide React | Icons |
+| Git & GitHub | Version control and source code management |
+| Vercel | Website deployment |
+| Hostinger | Domain registration |
+
+## Getting Started
+
+### Prerequisites
+
+- [Node.js](https://nodejs.org/)
+- npm
+- Git
+
+## Development and Deployment
+
+The website was developed using Visual Studio Code. Git and GitHub were used to manage the source code and track changes.
+
+The website is deployed on Vercel, with the custom domain **starinteriors.info** connected to the live site.
+
+## Future Improvements
+
+- Add a content management system for updating projects and services
+- Expand the project gallery with categories and filters
+- Improve search visibility and local SEO
+- Add a dedicated enquiry form with validation
+- Continue improving performance and accessibility
+
+## Project Purpose
+
+This website was developed for **Starinteriors as a client project** to help the business present its services and completed work online and make it easier for potential customers to get in touch.
+
+---
+
+**Developer:** [Rohit Patil]
+
