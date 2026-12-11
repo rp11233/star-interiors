@@ -1,3 +1,4 @@
+
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 
@@ -25,6 +26,10 @@ import project13 from "../assets/Projects/13.jpeg";
 import project14 from "../assets/Projects/14.jpeg";
 import project15 from "../assets/Projects/15.jpeg";
 
+// NEW CONFERENCE ROOM IMAGES
+import project16 from "../assets/Projects/conference-room-1.jpeg";
+import project17 from "../assets/Projects/conference-room-2.jpeg";
+
 const projects = [
   project1,
   project2,
@@ -41,6 +46,8 @@ const projects = [
   project13,
   project14,
   project15,
+  project16,
+  project17,
 ];
 
 export default function OurWork() {
@@ -70,10 +77,7 @@ export default function OurWork() {
 
       <div className="mx-auto max-w-[1440px] px-5 py-20 sm:px-8 sm:py-24 md:px-12 md:py-28 lg:px-[6%]">
 
-        {/* =========================
-            SECTION INTRO
-        ========================== */}
-
+        {/* SECTION INTRO */}
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           whileInView={{
@@ -106,10 +110,7 @@ export default function OurWork() {
           </p>
         </motion.div>
 
-        {/* =========================
-            PROJECT IMAGE GRID
-        ========================== */}
-
+        {/* PROJECT IMAGE GRID */}
         <div className="mt-12 grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 md:mt-16 lg:gap-6">
           {visibleProjects.map((image, index) => (
             <motion.div
@@ -135,21 +136,22 @@ export default function OurWork() {
             >
               <img
                 src={image}
-                alt={`Starinteriors project ${index + 1}`}
+                alt={
+                  index >= 15
+                    ? "Conference Room Interior - Starinteriors"
+                    : `Starinteriors project ${index + 1}`
+                }
                 loading={index < 4 ? "eager" : "lazy"}
                 className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
               />
 
-              {/* Very subtle hover overlay */}
+              {/* Hover overlay */}
               <div className="pointer-events-none absolute inset-0 bg-black/0 transition-colors duration-500 group-hover:bg-black/[0.03]" />
             </motion.div>
           ))}
         </div>
 
-        {/* =========================
-            MORE PROJECTS BUTTON
-        ========================== */}
-
+        {/* MORE PROJECTS BUTTON */}
         {projects.length > 4 && (
           <motion.div
             className="mt-10 flex justify-center md:mt-14"
